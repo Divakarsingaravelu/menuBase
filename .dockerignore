@@ -1,0 +1,9 @@
+node_modules
+client/dist
+server/dist
+server/data/*.sqlite
+server/data/*.sqlite.*
+server/data/uploads
+.env
+.git
+*.log
